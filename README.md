@@ -35,6 +35,6 @@ GitHub Issues are public. Do not upload receipts, account details, credentials, 
 
 For purchases, accounts, payments or refunds, use [Elgato support](https://help.elgato.com/). See [SUPPORT.md](SUPPORT.md) for support scope.
 
-This repository contains support documentation only. It does not distribute product files or grant a license to them. Current packages retain their internal-review notices while public usage terms are being finalized.
+This repository contains support documentation only. It does not distribute product files or grant a license to them. Packaging revision 0.1.1 includes the owner-approved usage terms and shared support information. The profiles retain their authentic 0.1.0 inner exports; the icon packs are version 0.1.1. All four remain unreleased candidates, with in-game and physical testing pending.
 
 Night Cab is an independent Digital Melts product, not affiliated with or endorsed by SCS Software or Elgato. AI assisted artwork, configuration, code, copy and preview production. Names identify intended use; the game, hardware and third-party software are not included.
