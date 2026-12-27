@@ -1,0 +1,44 @@
+name: Problem or setup help
+description: Installation, profile setup, missing files or included artwork
+title: "[Support] "
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Do not post receipts, account/payment details, credentials, serial numbers, full profiles, paid artwork or product packages. Current in-game and physical testing remain pending."
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      options:
+        - Profile Starter
+        - Profile Complete
+        - Icons Starter
+        - Icons Complete
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Product version
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system, Stream Deck app version and device model
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: "Include steps to reproduce, expected behavior, actual behavior, page/control or icon name, state variant and any changes to game bindings. For profile issues, mention keyboard layout and whether ETS2 had focus."
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Public report
+      options:
+        - label: I have removed private information and have not attached full profiles, paid artwork or product packages.
+          required: true

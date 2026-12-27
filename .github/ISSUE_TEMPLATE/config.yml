@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Marketplace purchases, accounts or refunds
+    url: https://help.elgato.com/
+    about: Contact Elgato for private billing and account matters. Do not post purchase details in public issues.
